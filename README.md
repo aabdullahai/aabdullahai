@@ -1,42 +1,43 @@
 <!-- ===================================================================== -->
-<!--                        ANIMATED HEADER BANNER                         -->
+<!--                    SELF-HOSTED AI/ML HEADER BANNER                    -->
 <!-- ===================================================================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:24283b&height=210&section=header&text=Ahmad%20Abdullah&fontSize=52&fontColor=7aa2f7&fontAlignY=38&desc=AI%20%26%20Software%20Engineer%20%E2%80%A2%20%40aabdullahai&descSize=18&descColor=a9b1d6&descAlignY=62&animation=fadeIn" width="100%" alt="Ahmad Abdullah Header Banner" />
+  <img src="./assets/header.svg" width="100%" alt="Ahmad Abdullah — AI / ML Engineer" />
 </p>
 
 <!-- ===================================================================== -->
 <!--                          DYNAMIC TYPING INTRO                         -->
 <!-- ===================================================================== -->
 <p align="center">
-  <a href="https://github.com/aabdullahai">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1000&color=7DCFFF&center=true&vCenter=true&multiline=false&width=700&height=42&lines=Building+Intelligent+Systems+%26+Scalable+Software;Exploring+AI%2C+Automation+%26+Modern+Full-Stack+Engineering;Open+Source+Builder+%E2%80%A2+Continuous+Learner" alt="Typing SVG" />
-  </a>
+  <a href="https://github.com/aabdullahai"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=1000&color=7DCFFF&center=true&vCenter=true&multiline=false&width=760&height=42&lines=AI+%2F+ML+Engineer+%E2%80%A2+Building+Production+LLM+%26+Agent+Systems;Deep+Learning+%E2%80%A2+Computer+Vision+%E2%80%A2+NLP+%E2%80%A2+MLOps;Turning+Research+Into+Reliable%2C+Scalable+AI+Products" alt="Typing SVG" /></a>
 </p>
 
 <!-- ===================================================================== -->
 <!--                   CONNECT PILLS & REAL-TIME BADGES                    -->
 <!-- ===================================================================== -->
 <p align="center">
-  <a href="https://github.com/aabdullahai">
-    <img src="https://github-cards-steel.vercel.app/api/pill?label=GitHub&icon=github&theme=tokyonight&style=glass" alt="GitHub" />
-  </a>
-  <a href="https://github.com/aabdullahai?tab=repositories">
-    <img src="https://github-cards-steel.vercel.app/api/pill?label=Repositories&icon=link&theme=tokyonight&style=glass" alt="Repositories" />
-  </a>
-  <a href="https://github.com/aabdullahai?tab=stars">
-    <img src="https://github-cards-steel.vercel.app/api/pill?label=Starred&icon=globe&theme=tokyonight&style=glass" alt="Starred" />
-  </a>
+  <a href="https://github.com/aabdullahai"><img src="https://github-cards-steel.vercel.app/api/pill?label=GitHub&icon=github&theme=tokyonight&style=glass" alt="GitHub" /></a>&nbsp;
+  <a href="https://github.com/aabdullahai?tab=repositories"><img src="https://github-cards-steel.vercel.app/api/pill?label=Repositories&icon=link&theme=tokyonight&style=glass" alt="Repositories" /></a>&nbsp;
+  <a href="https://github.com/aabdullahai?tab=stars"><img src="https://github-cards-steel.vercel.app/api/pill?label=Starred&icon=globe&theme=tokyonight&style=glass" alt="Starred" /></a>&nbsp;
   <img src="https://github-cards-steel.vercel.app/api/views?username=aabdullahai&label=Profile+Views&theme=tokyonight&style=glass" alt="Profile Views" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/aabdullahai?tab=followers">
-    <img src="https://img.shields.io/github/followers/aabdullahai?label=Followers&style=for-the-badge&color=7aa2f7&labelColor=1a1b27&logo=github&logoColor=c0caf5" alt="GitHub Followers" />
-  </a>
-  <a href="https://github.com/aabdullahai?tab=repositories">
-    <img src="https://img.shields.io/github/stars/aabdullahai?affiliations=OWNER%2CCOLLABORATOR&label=Total%20Stars&style=for-the-badge&color=bb9af7&labelColor=1a1b27&logo=starship&logoColor=c0caf5" alt="Total Stars" />
-  </a>
+  <a href="https://github.com/aabdullahai?tab=followers"><img src="https://img.shields.io/github/followers/aabdullahai?label=Followers&style=for-the-badge&color=7aa2f7&labelColor=1a1b27&logo=github&logoColor=c0caf5" alt="GitHub Followers" /></a>&nbsp;
+  <a href="https://github.com/aabdullahai?tab=repositories"><img src="https://img.shields.io/github/stars/aabdullahai?affiliations=OWNER%2CCOLLABORATOR&label=Total%20Stars&style=for-the-badge&color=bb9af7&labelColor=1a1b27&logo=starship&logoColor=c0caf5" alt="Total Stars" /></a>
+</p>
+
+<!-- ===================================================================== -->
+<!--               PARTY PARROT & VIBING CREW ACCENT STRIP                 -->
+<!-- ===================================================================== -->
+<p align="center">
+  <img src="https://cultofthepartyparrot.com/parrots/hd/parrot.gif" height="32" alt="Party Parrot" />&nbsp;
+  <img src="https://cultofthepartyparrot.com/parrots/hd/congaparrot.gif" height="32" alt="Conga Parrot" />&nbsp;
+  <img src="https://cultofthepartyparrot.com/parrots/hd/fastparrot.gif" height="32" alt="Fast Party Parrot" />&nbsp;
+  <img src="https://media.giphy.com/media/GeimqsH0TLDt4tScGw/giphy.gif" height="32" alt="Vibing Party Cat" />&nbsp;
+  <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" height="32" alt="Coding Cat" />&nbsp;
+  <img src="https://cultofthepartyparrot.com/parrots/hd/shuffleparrot.gif" height="32" alt="Shuffle Parrot" />&nbsp;
+  <img src="https://cultofthepartyparrot.com/parrots/hd/parrot.gif" height="32" alt="Party Parrot" />
 </p>
 
 ---
@@ -46,12 +47,13 @@
 ```yaml
 name: Ahmad Abdullah
 handle: "@aabdullahai"
-role: AI & Software Engineer
-focus:
-  - Artificial Intelligence, Agents & Automation
-  - Full-Stack Web & API Architecture
-  - Clean, Production-Grade Open Source Software
-motto: "Build systems that are reliable, measurable, and genuinely useful."
+role: AI / ML Engineer
+specialties:
+  - Large Language Models (LLMs), RAG & Agentic Workflows
+  - Deep Learning, Computer Vision & Natural Language Processing
+  - Model Fine-Tuning, Evaluation & Production MLOps
+  - High-Throughput AI APIs & Scalable Inference Systems
+philosophy: "Train cleanly, evaluate rigorously, ship models that matter."
 ```
 
 ---
@@ -99,12 +101,10 @@ Uncomment this section after enabling `.github/workflows/snake.yml` (requires pu
 
 ---
 
-## Tech Stack & Toolkit
+## AI / ML Stack & Engineering Toolkit
 
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,ts,js,cpp,nextjs,react,nodejs,fastapi,tailwind,postgres,mongodb,docker,git,github,linux,vscode&perline=8&theme=dark" alt="Tech Stack Icons" />
-  </a>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,opencv,fastapi,docker,kubernetes,postgres,redis,aws,gcp,linux,git,github,vscode&perline=8&theme=dark" alt="AI/ML Tech Stack Icons" /></a>
 </p>
 
 ---
@@ -112,16 +112,12 @@ Uncomment this section after enabling `.github/workflows/snake.yml` (requires pu
 ## Featured Projects
 
 <p align="center">
-  <a href="https://github.com/aabdullahai/aabdullahai">
-    <img src="https://github-cards-steel.vercel.app/api/pin?username=aabdullahai&repo=aabdullahai&theme=tokyonight&style=glass" alt="aabdullahai profile repository" width="420" />
-  </a>
+  <a href="https://github.com/aabdullahai/aabdullahai"><img src="https://github-cards-steel.vercel.app/api/pin?username=aabdullahai&repo=aabdullahai&theme=tokyonight&style=glass" alt="aabdullahai profile repository" width="420" /></a>
 </p>
 
 <!--
-  Add more pinned repositories as you publish them:
-  <a href="https://github.com/aabdullahai/YOUR_REPO">
-    <img src="https://github-cards-steel.vercel.app/api/pin?username=aabdullahai&repo=YOUR_REPO&theme=tokyonight&style=glass" alt="YOUR_REPO" width="420" />
-  </a>
+  Add more pinned AI/ML repositories as you publish them:
+  <a href="https://github.com/aabdullahai/YOUR_REPO"><img src="https://github-cards-steel.vercel.app/api/pin?username=aabdullahai&repo=YOUR_REPO&theme=tokyonight&style=glass" alt="YOUR_REPO" width="420" /></a>
 -->
 
 <!--
@@ -139,9 +135,34 @@ Uncomment this block (and restore the RECENT_ACTIVITY HTML comment tags) after e
 
 ---
 
+## When Training Loss Finally Converges
+
+<p align="center">
+  <table>
+    <tr>
+      <td align="center" width="180">
+        <img src="https://cultofthepartyparrot.com/parrots/hd/fastparrot.gif" height="90" alt="Dancing Party Parrot" /><br />
+        <sub><b>Party Parrot</b></sub>
+      </td>
+      <td align="center" width="180">
+        <img src="https://media.giphy.com/media/GeimqsH0TLDt4tScGw/giphy.gif" height="90" alt="CatJAM Vibing Party Cat" /><br />
+        <sub><b>Cat Party Mode</b></sub>
+      </td>
+      <td align="center" width="180">
+        <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" height="90" alt="Fast Coding Cat" /><br />
+        <sub><b>Shipping Models</b></sub>
+      </td>
+      <td align="center" width="180">
+        <img src="https://media.giphy.com/media/l3vRlT2k2L35Cnn5C/giphy.gif" height="90" alt="Dancing Animal" /><br />
+        <sub><b>Zero Val Loss</b></sub>
+      </td>
+    </tr>
+  </table>
+</p>
+
 <!-- ===================================================================== -->
-<!--                        ANIMATED FOOTER WAVE                           -->
+<!--                    SELF-HOSTED AI/ML FOOTER BANNER                    -->
 <!-- ===================================================================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24283b,50:1a1b27,100:0d1117&height=110&section=footer" width="100%" alt="Footer Wave" />
+  <img src="./assets/footer.svg" width="100%" alt="Ahmad Abdullah Footer Banner" />
 </p>

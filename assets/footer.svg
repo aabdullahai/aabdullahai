@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 100" width="1200" height="100" role="img" aria-label="Footer Banner">
+  <defs>
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="50%" stop-color="#1a1b27" />
+      <stop offset="100%" stop-color="#0d1117" />
+    </linearGradient>
+    <linearGradient id="fAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7dcfff" stop-opacity="0.28" />
+      <stop offset="50%" stop-color="#7aa2f7" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#bb9af7" stop-opacity="0.28" />
+    </linearGradient>
+    <clipPath id="fClip">
+      <rect x="0" y="0" width="1200" height="100" rx="14" ry="14" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#fClip)">
+    <rect width="1200" height="100" fill="url(#fBg)" />
+    <path d="M0,42 C240,8 480,76 760,36 C960,8 1100,52 1200,34 L1200,100 L0,100 Z" fill="url(#fAccent)" />
+    <text x="600" y="72" text-anchor="middle" fill="#c0caf5" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="13" letter-spacing="1.4">
+      ENGINEERED WITH PRECISION • AHMAD ABDULLAH (@AABDULLAHAI)
+    </text>
+    <rect x="0.75" y="0.75" width="1198.5" height="98.5" rx="13.5" fill="none" stroke="#2f3549" stroke-width="1.5" />
+  </g>
+</svg>
