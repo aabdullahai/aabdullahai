@@ -28,16 +28,70 @@
 </p>
 
 <!-- ===================================================================== -->
-<!--               PARTY PARROT & VIBING CREW ACCENT STRIP                 -->
+<!--        DANCING PARROTS, CATS & ANIMALS PARTY PARADE (TOP)             -->
 <!-- ===================================================================== -->
 <p align="center">
-  <img src="https://cultofthepartyparrot.com/parrots/hd/parrot.gif" height="32" alt="Party Parrot" />&nbsp;
-  <img src="https://cultofthepartyparrot.com/parrots/hd/congaparrot.gif" height="32" alt="Conga Parrot" />&nbsp;
-  <img src="https://cultofthepartyparrot.com/parrots/hd/fastparrot.gif" height="32" alt="Fast Party Parrot" />&nbsp;
-  <img src="https://media.giphy.com/media/GeimqsH0TLDt4tScGw/giphy.gif" height="32" alt="Vibing Party Cat" />&nbsp;
-  <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" height="32" alt="Coding Cat" />&nbsp;
-  <img src="https://cultofthepartyparrot.com/parrots/hd/shuffleparrot.gif" height="32" alt="Shuffle Parrot" />&nbsp;
-  <img src="https://cultofthepartyparrot.com/parrots/hd/parrot.gif" height="32" alt="Party Parrot" />
+  <img src="https://cultofthepartyparrot.com/parrots/hd/parrot.gif" height="34" alt="Party Parrot" />&nbsp;
+  <img src="https://cultofthepartyparrot.com/parrots/hd/congaparrot.gif" height="34" alt="Conga Parrot" />&nbsp;
+  <img src="https://cultofthepartyparrot.com/parrots/hd/fastparrot.gif" height="34" alt="Fast Parrot" />&nbsp;
+  <img src="https://cultofthepartyparrot.com/parrots/hd/ultrafastparrot.gif" height="34" alt="Ultra Fast Parrot" />&nbsp;
+  <img src="https://cultofthepartyparrot.com/guests/hd/vibepartycat.gif" height="34" alt="Vibe Party Cat" />&nbsp;
+  <img src="https://cultofthepartyparrot.com/guests/hd/partyblobcat.gif" height="34" alt="Party Blob Cat" />&nbsp;
+  <img src="https://cultofthepartyparrot.com/guests/catparrot.gif" height="34" alt="Cat Parrot" />&nbsp;
+  <img src="https://cultofthepartyparrot.com/guests/hd/nyanparrot.gif" height="34" alt="Nyan Cat Parrot" />&nbsp;
+  <img src="https://cultofthepartyparrot.com/guests/hd/dogeparrot.gif" height="34" alt="Party Doge" />&nbsp;
+  <img src="https://cultofthepartyparrot.com/guests/congadoge.gif" height="34" alt="Conga Doge" />&nbsp;
+  <img src="https://cultofthepartyparrot.com/guests/hd/discoduck.gif" height="34" alt="Disco Duck" />&nbsp;
+  <img src="https://cultofthepartyparrot.com/guests/hd/partysloth.gif" height="34" alt="Party Sloth" />&nbsp;
+  <img src="https://cultofthepartyparrot.com/guests/partyowl.gif" height="34" alt="Party Owl" />&nbsp;
+  <img src="https://cultofthepartyparrot.com/guests/hd/partygopher.gif" height="34" alt="Party Gopher" />&nbsp;
+  <img src="https://cultofthepartyparrot.com/parrots/hd/moonwalkingparrot.gif" height="34" alt="Moonwalking Parrot" />&nbsp;
+  <img src="https://cultofthepartyparrot.com/parrots/hd/shuffleparrot.gif" height="34" alt="Shuffle Parrot" />&nbsp;
+  <img src="https://cultofthepartyparrot.com/parrots/hd/dealwithitparrot.gif" height="34" alt="Deal With It Parrot" />&nbsp;
+  <img src="https://cultofthepartyparrot.com/parrots/hd/coffeeparrot.gif" height="34" alt="Coffee Parrot" />
+</p>
+
+## When Training Loss Finally Converges
+
+<p align="center">
+  <table>
+    <tr>
+      <td align="center" width="180">
+        <img src="https://cultofthepartyparrot.com/parrots/hd/fastparrot.gif" height="84" alt="Dancing Party Parrot" /><br />
+        <sub><b>Party Parrot</b></sub>
+      </td>
+      <td align="center" width="180">
+        <img src="https://cultofthepartyparrot.com/guests/hd/vibepartycat.gif" height="84" alt="Vibing Party Cat" /><br />
+        <sub><b>Cat Party Mode</b></sub>
+      </td>
+      <td align="center" width="180">
+        <img src="https://cultofthepartyparrot.com/guests/hd/discoduck.gif" height="84" alt="Disco Duck" /><br />
+        <sub><b>Disco Duck</b></sub>
+      </td>
+      <td align="center" width="180">
+        <img src="https://cultofthepartyparrot.com/guests/hd/dogeparrot.gif" height="84" alt="Party Doge" /><br />
+        <sub><b>Party Doge</b></sub>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" width="180">
+        <img src="https://cultofthepartyparrot.com/guests/hd/partyblobcat.gif" height="84" alt="Dancing Blob Cat" /><br />
+        <sub><b>Dancing Cat</b></sub>
+      </td>
+      <td align="center" width="180">
+        <img src="https://cultofthepartyparrot.com/guests/hd/partysloth.gif" height="84" alt="Party Sloth" /><br />
+        <sub><b>Party Sloth</b></sub>
+      </td>
+      <td align="center" width="180">
+        <img src="https://cultofthepartyparrot.com/parrots/hd/moonwalkingparrot.gif" height="84" alt="Moonwalking Parrot" /><br />
+        <sub><b>Moonwalk Parrot</b></sub>
+      </td>
+      <td align="center" width="180">
+        <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" height="84" alt="Fast Coding Cat" /><br />
+        <sub><b>Shipping Models</b></sub>
+      </td>
+    </tr>
+  </table>
 </p>
 
 ---
@@ -134,31 +188,6 @@ Uncomment this block (and restore the RECENT_ACTIVITY HTML comment tags) after e
 -->
 
 ---
-
-## When Training Loss Finally Converges
-
-<p align="center">
-  <table>
-    <tr>
-      <td align="center" width="180">
-        <img src="https://cultofthepartyparrot.com/parrots/hd/fastparrot.gif" height="90" alt="Dancing Party Parrot" /><br />
-        <sub><b>Party Parrot</b></sub>
-      </td>
-      <td align="center" width="180">
-        <img src="https://media.giphy.com/media/GeimqsH0TLDt4tScGw/giphy.gif" height="90" alt="CatJAM Vibing Party Cat" /><br />
-        <sub><b>Cat Party Mode</b></sub>
-      </td>
-      <td align="center" width="180">
-        <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" height="90" alt="Fast Coding Cat" /><br />
-        <sub><b>Shipping Models</b></sub>
-      </td>
-      <td align="center" width="180">
-        <img src="https://media.giphy.com/media/l3vRlT2k2L35Cnn5C/giphy.gif" height="90" alt="Dancing Animal" /><br />
-        <sub><b>Zero Val Loss</b></sub>
-      </td>
-    </tr>
-  </table>
-</p>
 
 <!-- ===================================================================== -->
 <!--                    SELF-HOSTED AI/ML FOOTER BANNER                    -->
