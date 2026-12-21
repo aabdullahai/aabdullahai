@@ -51,10 +51,10 @@
   <img src="https://cultofthepartyparrot.com/parrots/hd/coffeeparrot.gif" height="34" alt="Coffee Parrot" />
 </p>
 
-## When Training Loss Finally Converges
+<h2 align="center">When Training Loss Finally Converges</h2>
 
-<p align="center">
-  <table>
+<div align="center">
+  <table align="center">
     <tr>
       <td align="center" width="180">
         <img src="https://cultofthepartyparrot.com/parrots/hd/fastparrot.gif" height="84" alt="Dancing Party Parrot" /><br />
@@ -92,7 +92,7 @@
       </td>
     </tr>
   </table>
-</p>
+</div>
 
 ---
 
